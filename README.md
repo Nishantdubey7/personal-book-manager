@@ -1,5 +1,10 @@
 # 📚 Shelf — Personal Book Manager
 
+## 🚀 Live Demo
+
+- **Frontend:** https://personal-book-manager-nine.vercel.app
+- **Backend API:** https://personal-book-manager-vjem.onrender.com
+
 A quiet, elegant space to log your books, reflect on your reading habits, and rediscover your favorite authors. Built as a production-ready full-stack MERN application featuring a modern Next.js 15 frontend, secure JWT authentication, and a polished reading experience.
 
 ## Tech Stack
